@@ -7,8 +7,6 @@ Aplicação web de página única para identificar incorporadoras imobiliárias 
 🔗 **Aplicação no ar:** [achaki.onrender.com](https://achaki.onrender.com/)  
 *(Hospedado no plano gratuito do Render — a primeira abertura após inatividade pode levar alguns segundos.)*
 
-> **Nota sobre o código-fonte:** o código de produção e o histórico original permanecem em repositório privado para proteger as credenciais de API e a integração de deploy contínuo com o Render.
-
 ## O Problema
 Na originação comercial e de crédito imobiliário, mapear novas incorporadoras cedo exige cruzar manualmente registros públicos dispersos e descartar empresas inativas, holdings ou operações fora do perfil. No início da operação, o primeiro projeto geralmente roda no próprio CNPJ recém-aberto da incorporadora — antes mesmo da criação de uma SPE dedicada.
 
